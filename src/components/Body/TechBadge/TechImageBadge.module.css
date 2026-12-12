@@ -21,6 +21,12 @@
     position: relative;
     z-index: 5;
 }
+
+.dark .spanIcon {
+    background-color: #f8fafc;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.55),
+        0 8px 18px rgba(0, 0, 0, 0.35);
+}
 .nextBrand {
     background-image: url("/assets/images/fa-next-dark.svg");
     background-size: 70%;
@@ -50,6 +56,14 @@
     object-fit: cover;
     background-repeat: no-repeat;
     background-position: center;
+}
+
+.dark .tailwindBrand {
+    background-image: url("/assets/images/fa-tailwind.svg");
+}
+
+.dark .flutterBrand {
+    background-image: url("/assets/images/fa-flutter.svg");
 }
 
 .tooltip {

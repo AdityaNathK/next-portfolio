@@ -46,7 +46,7 @@ const Landing = () => {
                 <section aria-label="Social profiles" className="flex gap-5 w-full mt-10 md:mt-14 justify-center">
                     <Link aria-label="GitHub profile" href="https://github.com/AdityaNathK" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon
-                            className={` w-6 h-6 px-2 py-2 bg-[#333] text-white hover:bg-white rounded-[50%] hover:text-[#333]`}
+                            className={`w-6 h-6 p-2 bg-[#333] text-white hover:bg-white rounded-full ring-2 ring-white/70 shadow-lg hover:text-[#333]`}
                             icon={faGithub}
                         />
                     </Link>
@@ -57,7 +57,7 @@ const Landing = () => {
                         rel="noopener noreferrer"
                     >
                         <FontAwesomeIcon
-                            className={` w-6 h-6 px-2 py-2 bg-[#0072b1] text-white hover:bg-white rounded-[50%] hover:text-[#0072b1]`}
+                            className={`w-6 h-6 p-2 bg-[#0072b1] text-white hover:bg-white rounded-full ring-2 ring-white/70 shadow-lg hover:text-[#0072b1]`}
                             icon={faLinkedin}
                         />
                     </Link>
@@ -68,7 +68,7 @@ const Landing = () => {
                         rel="noopener noreferrer"
                     >
                         <FontAwesomeIcon
-                            className={` w-6 h-6 px-2 py-2 bg-[#cb3837] text-white hover:bg-white rounded-[50%] hover:text-[#cb3837]`}
+                            className={`w-6 h-6 p-2 bg-[#cb3837] text-white hover:bg-white rounded-full ring-2 ring-white/70 shadow-lg hover:text-[#cb3837]`}
                             icon={faNpm}
                         />
                     </Link>

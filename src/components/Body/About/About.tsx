@@ -1,11 +1,7 @@
 import styles from "./About.module.css";
 import Image from "next/image";
-import { Inter, Roboto } from "next/font/google";
 import TechStackBadge from "@components/Body/TechBadge/TechStackBadge";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-    faLinkedin,
-    faGithub,
     faHtml5,
     faCss3Alt,
     faJs,
@@ -13,23 +9,19 @@ import {
     faSass,
 } from "@fortawesome/free-brands-svg-icons";
 import TechImageBadge from "@components/Body/TechBadge/TechImageBadge";
-const inter = Inter({
-    subsets: ["latin"],
-    weight: ["100", "300", "400", "500", "700"],
-});
 
 const About = () => {
     return (
-        <section id="about" className="h-full mainBody mb-20 contentWidth">
+        <section id="about" className="h-full mainBody mb-14 sm:mb-20 contentWidth">
             <h1
-                className={`text-left text-4xl mb-10 font-semibold headingClass w-full dark:text-sky-400`}
+                className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass w-full dark:text-sky-400"
             >
                 About Me
             </h1>
             <div className="grid grid-cols-1 lg:grid-cols-[2fr,1fr] gap-8 items-center">
-                <div className="flex  flex-col align-center ">
+                <div className="flex min-w-0 flex-col align-center">
                     <p
-                        className={`text-justify text-lg font-normal text-[#332a43] w-full dark:text-slate-200`}
+                        className="text-left text-base sm:text-lg leading-relaxed font-normal text-[#332a43] w-full dark:text-slate-200"
                     >
                         I&apos;m on a journey to refine my skills and make a
                         mark in the digital world. I loves to bring ideas to
@@ -41,14 +33,13 @@ const About = () => {
                         and SCSS, I&apos;m eager to showcase my projects and
                         demonstrate my potential.&nbsp;
                     </p>
-                    <div className="flex flex-col sm:flex-row mt-10 lg:mt-20 mb-10 gap-5 ">
+                    <div className="flex flex-col mt-8 sm:mt-10 lg:mt-16 mb-8 sm:mb-10 gap-4 sm:gap-5">
                         <h3
-                            className={` flextext-left text-lg  font-semibold headingClass w-full dark:text-sky-400`}
+                            className="text-3xl sm:text-4xl leading-tight font-semibold headingClass w-full dark:text-sky-400"
                         >
-                            My <br />
-                            Tech Stack
+                            My Skill Stack
                         </h3>
-                        <div className="flex flex-wrap gap-3 items-center min-w-0">
+                        <div className="flex flex-wrap gap-2 sm:gap-3 items-center min-w-0">
                             <TechStackBadge
                                 isSocial={false}
                                 tooltip="HTML"
@@ -98,7 +89,7 @@ const About = () => {
                         </div>
                     </div>
                 </div>
-                <section className="flex align-center w-full justify-end h-full">
+                <section className="hidden lg:flex align-center w-full justify-end h-full">
                     <div className={`${styles.box} mx-auto lg:ml-auto`}>
                         <Image
                             className={styles.profileImage}

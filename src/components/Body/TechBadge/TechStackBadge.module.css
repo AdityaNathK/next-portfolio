@@ -23,7 +23,9 @@
 }
 
 .dark .spanIcon {
-    background: #1b1b1b;
+    background: #f8fafc;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.55),
+        0 8px 18px rgba(0, 0, 0, 0.35);
 }
 
 .icon:hover .spanIcon .iconStyles {
@@ -65,6 +67,18 @@
 
 .linkedInBrand {
     color: #0072b1;
+}
+
+.dark .jsBrand {
+    color: #806300;
+}
+
+.dark .reactBrand {
+    color: #00718f;
+}
+
+.dark .scssBrand {
+    color: #a43d70;
 }
 
 .tooltip {

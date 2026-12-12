@@ -5,6 +5,7 @@ import useTheme from "@components/hooks/useTheme";
 import { useEffect, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSun, faMoon } from "@fortawesome/free-solid-svg-icons";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import GithubCat from "@components/GithubCat/GithubCat";
 import GithubCatDark from "@components/GithubCat/GithubCatDark";
 
@@ -64,13 +65,13 @@ const Navigation = () => {
             <header
                 className={`${
                     isScrolled ? "bg-white shadow-md dark:bg-[#332a43]" : ""
-                } sticky top-0 z-30 navHeader`}
+                } sticky top-0 z-30 navHeader max-[640px]:top-3 max-[640px]:mx-3 max-[640px]:rounded-2xl max-[640px]:border max-[640px]:border-slate-200/70 max-[640px]:bg-white/90 max-[640px]:shadow-lg max-[640px]:backdrop-blur-xl max-[640px]:dark:border-white/10 max-[640px]:dark:bg-[#332a43]/90`}
             >
                 {(mode === "dark" && <GithubCatDark />) || <GithubCat />}
 
-                <div className="flex flex-wrap justify-between gap-3 items-center pt-[15px] pb-[15px] px-4 sm:px-8 lg:px-[8rem] font-semibold text-[#332a43] text-lg contentWidth">
+                <div className="flex flex-wrap justify-between gap-3 items-center pt-[15px] pb-[15px] px-4 sm:px-8 lg:px-[8rem] font-semibold text-[#332a43] text-lg contentWidth max-[640px]:flex-nowrap max-[640px]:py-2 max-[640px]:px-4">
                     <Logo />
-                    <nav aria-label="Main navigation" className="flex justify-between gap-3 sm:gap-6 md:gap-10 lg:gap-20">
+                    <nav aria-label="Main navigation" className="hidden md:flex justify-between gap-3 sm:gap-6 md:gap-10 lg:gap-20">
                         <CustomLink
                             isButton={false}
                             href="#home"
@@ -95,7 +96,7 @@ const Navigation = () => {
                             onScroll={false}
                         />
                     </nav>
-                    <nav aria-label="Appearance and contact" className="flex flex-row items-center gap-3 sm:gap-5">
+                    <nav aria-label="Appearance and contact" className="hidden md:flex flex-row items-center gap-3 sm:gap-5">
                             <CustomLink
                                 isButton={true}
                                 href="#contact"
@@ -125,6 +126,15 @@ const Navigation = () => {
                             )}
                         </button>
                     </nav>
+                    <Link
+                        aria-label="GitHub profile"
+                        href="https://github.com/AdityaNathK"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hidden max-[640px]:inline-flex items-center justify-center rounded-full p-2 text-[#332a43] hover:bg-slate-100 dark:text-slate-100 dark:hover:bg-white/10"
+                    >
+                        <FontAwesomeIcon icon={faGithub} className="h-5 w-5" />
+                    </Link>
                 </div>
             </header>
         </>

@@ -34,39 +34,45 @@ const Contact = () => {
         }
     };
 
-    const inputStyles = "mb-8 px-2 py-2 bg-white border dark:border-none rounded dark:bg-slate-600 caret-sky-400";
-    const submitBtnStyles = "w-full sm:w-auto px-12 sm:px-20 py-2 bg-red-400 text-xl sm:text-2xl hover:bg-sky-600 dark:hover:bg-red-400 font-semibold text-slate-200 dark:bg-sky-500 dark:hover:text-white border-none cursor-pointer mx-auto rounded mb-4";
+    const inputStyles = "w-full px-3 py-3 bg-white border dark:border-none rounded dark:bg-slate-600 caret-sky-400";
+    const submitBtnStyles = "w-full sm:w-auto px-12 sm:px-20 py-3 bg-red-400 text-lg sm:text-xl hover:bg-sky-600 dark:hover:bg-red-400 font-semibold text-slate-200 dark:bg-sky-500 dark:hover:text-white border-none cursor-pointer rounded";
 
     return (
-        <div className="grid grid-cols-1 lg:grid-cols-2 max-w-[1440px] gap-8 lg:gap-12 mainBody mx-auto dark:bg-transparent items-center">
-            <section aria-hidden="true" className="w-full max-w-xl mx-auto flex items-center order-2 lg:order-2">
+        <div className="grid grid-cols-1 md:grid-cols-2 max-w-[1440px] mainBody mx-auto mb-14 sm:mb-20 gap-8 lg:gap-12 items-center dark:bg-transparent">
+            <section id="contact" className="h-full w-full min-w-0 relative py-0 backdrop-blur contentWidth order-1">
+                <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass dark:text-sky-400">
+                    Contact Me
+                </h1>
+                <p className="text-left text-base sm:text-lg leading-relaxed mb-6 sm:mb-8 font-medium text-[#332a43] dark:text-slate-200">
+                    Don&apos;t be shy! Send me a message.
+                </p>
+                <form ref={form} onSubmit={sendEmail} className="flex flex-col gap-5 max-w-[600px] dark:text-slate-200 text-[#332a43]">
+                    <div className="flex flex-col gap-2">
+                        <label className="text-base font-medium" htmlFor="contact-name">Full Name</label>
+                        <input id="contact-name" className={inputStyles} type="text" name="user_name" autoComplete="name" placeholder="Enter your full name" required />
+                    </div>
+                    <div className="flex flex-col gap-2">
+                        <label className="text-base font-medium" htmlFor="contact-email">Email</label>
+                        <input id="contact-email" className={inputStyles} type="email" name="user_email" autoComplete="email" placeholder="Enter your email address" required />
+                    </div>
+                    <div className="flex flex-col gap-2">
+                        <label className="text-base font-medium" htmlFor="contact-message">Message</label>
+                        <textarea id="contact-message" className={`${inputStyles} min-h-32`} name="message" rows={5} placeholder="Write your message" required />
+                    </div>
+                    <button type="submit" disabled={isSending} className={`${submitBtnStyles} disabled:cursor-wait disabled:opacity-60`}>
+                        {isSending ? "Sending…" : "Send"}
+                    </button>
+                    <p role="status" aria-live="polite" className="min-h-6 text-center">{status}</p>
+                </form>
+            </section>
+            <section aria-hidden="true" className="hidden md:flex w-full items-center justify-end order-2">
                 <Image
-                    className="relative w-full rounded-xl"
+                    className="relative w-full max-w-xl rounded-xl"
                     src="/assets/images/mail.webp"
                     alt=""
                     width={600}
                     height={600}
                 />
-            </section>
-            <section id="contact" className="h-full w-full min-w-0 relative py-5 backdrop-blur contentWidth order-1">
-                <h1 className="text-left text-4xl mb-5 font-semibold headingClass dark:text-sky-400">
-                    Contact Me
-                </h1>
-                <p className="text-left text-xl mb-5 font-medium text-[#332a43] dark:text-slate-200">
-                    Don&apos;t be shy! Send me a message.
-                </p>
-                <form ref={form} onSubmit={sendEmail} className="flex flex-col max-w-[600px] dark:text-slate-200 text-[#332a43]">
-                    <label className="mb-2 text-md font-medium" htmlFor="contact-name">Full Name</label>
-                    <input id="contact-name" className={inputStyles} type="text" name="user_name" autoComplete="name" placeholder="Enter your full name" required />
-                    <label className="mb-2 text-md font-medium" htmlFor="contact-email">Email</label>
-                    <input id="contact-email" className={inputStyles} type="email" name="user_email" autoComplete="email" placeholder="Enter your email address" required />
-                    <label className="mb-2 text-md font-medium" htmlFor="contact-message">Message</label>
-                    <textarea id="contact-message" className={`${inputStyles} min-h-32`} name="message" rows={5} placeholder="Write your message" required />
-                    <button type="submit" disabled={isSending} className={`${submitBtnStyles} disabled:cursor-wait disabled:opacity-60`}>
-                        {isSending ? "Sending…" : "Send"}
-                    </button>
-                    <p role="status" aria-live="polite" className="mb-5 min-h-6 text-center">{status}</p>
-                </form>
             </section>
         </div>
     );

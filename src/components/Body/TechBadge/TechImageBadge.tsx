@@ -28,7 +28,7 @@ const TechImageBadge = (props: svgBadgeProps) => {
             <div className={`${styles.icon} ${brandStyles} font-medium`}>
                 <div className={styles.tooltip}>{tooltip}</div>
                 <span
-                    className={`${styles.spanIcon} dark:bg-[#554570] ${brandStyles}`}
+                    className={`${styles.spanIcon} ${brandStyles}`}
                 ></span>
             </div>
         </div>
