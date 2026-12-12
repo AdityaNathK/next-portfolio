@@ -26,7 +26,7 @@ const Landing = () => {
             id="home"
             className="flex flex-col justify-center relative min-h-[calc(100svh-5rem)] py-16 items-center mainBody contentWidth"
         >
-            <section className="flex w-full max-w-4xl flex-col justify-between self-center relative md:-top-12 text-[#332a43] dark:text-slate-200">
+            <section className="flex w-full max-w-5xl flex-col justify-between self-center relative md:-top-12 text-[#332a43] dark:text-slate-200">
                 <div className="text-2xl my-2">
                     <h1 className="text-3xl sm:text-4xl md:text-5xl text-center leading-tight">
                         Hi I&apos;m&nbsp;
@@ -36,11 +36,10 @@ const Landing = () => {
                     </h1>
                 </div>
                 <br />
-                <p className="text-base sm:text-xl md:text-2xl font-medium text-center px-0 sm:px-8 md:px-16 lg:px-24 leading-relaxed">
-                    I specialize in translating design concepts into functional
-                    responsive websites with a focus on creating engaging and
-                    user-friendly web experiences
-                    <br />I am based in Australia 🇦🇺
+                <p className="text-base sm:text-xl md:text-2xl font-medium text-center lg:px-0 sm:px-8 md:px-16 lg:px-24 leading-relaxed">
+                    <span className="text-red-400 font-semibold text-slate-200 dark:text-sky-400 dark:hover:bg-transparent hover:bg-transparent hover:text-sky-600 dark:hover:text-red-400">I</span> specialize in translating design concepts into functional
+                    responsive websites with a focus on creating engaging and user-friendly web experiences
+                    <br /><span className="text-red-400 font-semibold text-slate-200 dark:text-sky-400 dark:hover:bg-transparent hover:bg-transparent hover:text-sky-600 dark:hover:text-red-400">I</span> am based in Australia 🇦🇺
                     <span></span>
                 </p>
                 <section aria-label="Social profiles" className="flex gap-5 w-full mt-10 md:mt-14 justify-center">

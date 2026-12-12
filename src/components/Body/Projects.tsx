@@ -6,7 +6,7 @@ const Portfolio = () => {
             <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass dark:text-sky-400">
                 Portfolio
             </h1>
-            <p className="text-base sm:text-lg leading-relaxed font-normal mb-6 sm:mb-10 text-[#332a43] dark:text-slate-200">
+            <p className="text-base sm:text-lg md:text-xl leading-relaxed font-medium mb-6 sm:mb-10 text-[#332a43] dark:text-slate-200">
                 In this portfolio, you&apos;ll find a collection of my work that
                 highlights my dedication to creating clean and intuitive user
                 interfaces. From responsive designs to interactive elements,

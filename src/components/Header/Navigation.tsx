@@ -96,7 +96,7 @@ const Navigation = () => {
                             onScroll={false}
                         />
                     </nav>
-                    <nav aria-label="Appearance and contact" className="hidden md:flex flex-row items-center gap-3 sm:gap-5">
+                    <nav aria-label="Appearance and contact" className="hidden md:flex flex-row md:justify-stretch md:gap-10 sm:gap-5">
                             <CustomLink
                                 isButton={true}
                                 href="#contact"
