@@ -11,8 +11,9 @@ const Footer = () => {
         <section className="py-10 px-4 sm:px-10 lg:px-36 bg-[#232338] dark:bg-transparent mt-5 w-full text-xl font-semibold z-10 text-slate-200">
             <div className="flex flex-col sm:flex-row gap-5 items-center justify-between contentWidth">
                 <p className="w-full text-center sm:text-left text-base sm:text-xl">
-                    Copyright © 2023. All rights are reserved to Aditya Nath
-                    Kalla
+                    Copyright © 2023. All rights are reserved to <span className="px-2 bg-red-400 font-semibold text-slate-200 dark:bg-sky-500 dark:hover:bg-transparent hover:bg-transparent hover:text-sky-600 dark:hover:text-red-400">
+                            Aditya Nath Kalla
+                        </span>
                 </p>
                 <section className="flex gap-5 align-left">
                     <Link aria-label="GitHub profile" href="https://github.com/AdityaNathK" target="_blank" rel="noopener noreferrer">
