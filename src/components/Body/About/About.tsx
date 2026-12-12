@@ -93,7 +93,7 @@ const About = () => {
                     <div className={`${styles.box} mx-auto lg:ml-auto`}>
                         <Image
                             className={styles.profileImage}
-                            src="/assets/images/profile-image.jpg"
+                            src="/assets/images/profile-image.png"
                             alt="Profile image"
                             width={800}
                             height={800}

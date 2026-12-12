@@ -1,10 +1,4 @@
 import "@/styles/globals.css";
-import { Rajdhani } from "next/font/google";
-
-const rajdhani = Rajdhani({
-    subsets: ["latin"],
-    weight: ["300", "400", "500", "600", "700"],
-});
 
 export const metadata = {
     title: "Aditya Nath | Portfolio",
@@ -20,7 +14,7 @@ export default function RootLayout({
 }) {
     return (
         <html lang="en">
-            <body className={`${rajdhani.className}`}>{children}</body>
+            <body className="rajdhani-regular">{children}</body>
         </html>
     );
 }

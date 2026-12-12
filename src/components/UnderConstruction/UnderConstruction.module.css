@@ -1,9 +1,7 @@
-@import url("https://fonts.googleapis.com/css?family=Poiret+One|Source+Sans+Pro");
-
 .bodyMain {
     font-size: 110%;
     color: #ecf0f1;
-    font-family: "Source Sans Pro", sans-serif;
+    font-family: "Rajdhani", sans-serif;
     background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
     width: 100%;
     position: relative;
@@ -28,7 +26,7 @@
 }
 
 .title {
-    font-family: "Poiret One", cursive;
+    font-family: "Rajdhani", sans-serif;
     font-size: 4rem;
     margin-bottom: 0.5rem;
     width: 100%;
