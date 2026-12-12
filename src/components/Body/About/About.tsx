@@ -26,7 +26,7 @@ const About = () => {
             >
                 About Me
             </h1>
-            <div className="grid grid-cols-[2fr,1fr] gap-2 items-center place-items-end">
+            <div className="grid grid-cols-1 lg:grid-cols-[2fr,1fr] gap-8 items-center">
                 <div className="flex  flex-col align-center ">
                     <p
                         className={`text-justify text-lg font-normal text-[#332a43] w-full dark:text-slate-200`}
@@ -41,14 +41,14 @@ const About = () => {
                         and SCSS, I&apos;m eager to showcase my projects and
                         demonstrate my potential.&nbsp;
                     </p>
-                    <div className="flex flex-row mt-20 mb-10 gap-5 ">
+                    <div className="flex flex-col sm:flex-row mt-10 lg:mt-20 mb-10 gap-5 ">
                         <h3
                             className={` flextext-left text-lg  font-semibold headingClass w-full dark:text-sky-400`}
                         >
                             My <br />
                             Tech Stack
                         </h3>
-                        <div className="flex gap-3 items-center">
+                        <div className="flex flex-wrap gap-3 items-center min-w-0">
                             <TechStackBadge
                                 isSocial={false}
                                 tooltip="HTML"
@@ -99,7 +99,7 @@ const About = () => {
                     </div>
                 </div>
                 <section className="flex align-center w-full justify-end h-full">
-                    <div className={`${styles.box}`}>
+                    <div className={`${styles.box} mx-auto lg:ml-auto`}>
                         <Image
                             className={styles.profileImage}
                             src="/assets/images/profile-image.jpg"

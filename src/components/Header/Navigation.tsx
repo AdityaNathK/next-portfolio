@@ -17,16 +17,12 @@ type NavProps = {
 };
 
 export const CustomLink = (props: NavProps) => {
-    const { href, title, className, onScroll, isButton } = props;
+    const { href, title, className, isButton } = props;
     const handleScroll = (
         e: React.MouseEvent<HTMLAnchorElement, MouseEvent>
     ) => {
-        // first prevent the default behavior
         e.preventDefault();
-        // get the href and remove everything before the hash (#)
-        const href = e.currentTarget.href;
-        const targetId = href.replace(/.*\#/, "");
-        // get the element by id and use scrollIntoView
+        const targetId = href.slice(1);
         const elem = document.getElementById(targetId);
         elem?.scrollIntoView({
             behavior: "smooth",
@@ -35,7 +31,7 @@ export const CustomLink = (props: NavProps) => {
     return (
         <Link
             href={href}
-            scroll={onScroll}
+            scroll={false}
             className={
                 isButton
                     ? `${className}`
@@ -50,7 +46,7 @@ export const CustomLink = (props: NavProps) => {
     );
 };
 const Navigation = () => {
-    const [mode, toggleMode] = useTheme();
+    const [mode, toggleMode, themeReady] = useTheme();
     const [isScrolled, setIsScrolled] = useState(false);
     useEffect(() => {
         const handleScroll = () => {
@@ -72,9 +68,9 @@ const Navigation = () => {
             >
                 {(mode === "dark" && <GithubCatDark />) || <GithubCat />}
 
-                <div className="flex justify-between items-center  pt-[15px] pb-[15px] px-[8rem] font-semibold text-[#332a43] text-lg contentWidth">
+                <div className="flex flex-wrap justify-between gap-3 items-center pt-[15px] pb-[15px] px-4 sm:px-8 lg:px-[8rem] font-semibold text-[#332a43] text-lg contentWidth">
                     <Logo />
-                    <nav className="flex justfy-between gap-20">
+                    <nav aria-label="Main navigation" className="flex justify-between gap-3 sm:gap-6 md:gap-10 lg:gap-20">
                         <CustomLink
                             isButton={false}
                             href="#home"
@@ -99,29 +95,22 @@ const Navigation = () => {
                             onScroll={false}
                         />
                     </nav>
-                    <nav className="flex flex-row justify-stretch gap-10">
-                        <button
-                            type="button"
-                            className="bg-red-400 text-slate-200 rounded hover:bg-sky-600 dark:bg-sky-500 dark:hover:bg-red-400 hover:text-slate-200 
-                            dark:hover:text-white px-2"
-                        >
+                    <nav aria-label="Appearance and contact" className="flex flex-row items-center gap-3 sm:gap-5">
                             <CustomLink
                                 isButton={true}
                                 href="#contact"
-                                className=""
+                                className="bg-red-400 text-slate-200 rounded hover:bg-sky-600 dark:bg-sky-500 dark:hover:bg-red-400 dark:hover:text-white px-2"
                                 title="Contact"
                                 onScroll={false}
                             />
-                        </button>
                         <button
+                            type="button"
+                            aria-label={mode === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+                            disabled={!themeReady}
                             onClick={() =>
-                                (
-                                    toggleMode as React.Dispatch<
-                                        React.SetStateAction<string>
-                                    >
-                                )(mode === "light" ? "dark" : "light")
+                                toggleMode()
                             }
-                            className="min-w-[18px]"
+                            className="min-w-[18px] disabled:opacity-50"
                         >
                             {mode === "dark" ? (
                                 <FontAwesomeIcon

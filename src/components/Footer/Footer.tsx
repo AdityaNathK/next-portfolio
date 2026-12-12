@@ -8,22 +8,24 @@ import Link from "next/link";
 
 const Footer = () => {
     return (
-        <section className="py-10 px-36 bg-[#232338] dark:bg-transparent mt-5 absolute w-full text-xl font-semibold z-10 text-slate-200">
-            <div className="flex flex-row items-center justify-between contentWidth">
-                <p className="w-full">
+        <section className="py-10 px-4 sm:px-10 lg:px-36 bg-[#232338] dark:bg-transparent mt-5 w-full text-xl font-semibold z-10 text-slate-200">
+            <div className="flex flex-col sm:flex-row gap-5 items-center justify-between contentWidth">
+                <p className="w-full text-center sm:text-left text-base sm:text-xl">
                     Copyright © 2023. All rights are reserved to Aditya Nath
                     Kalla
                 </p>
                 <section className="flex gap-5 align-left">
-                    <Link href="https://github.com/AdityaNathK" target="_blank">
+                    <Link aria-label="GitHub profile" href="https://github.com/AdityaNathK" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon
                             className={` px-2 py-2 hover:bg-white rounded-[50%] hover:text-[#333]`}
                             icon={faGithub}
                         />
                     </Link>
                     <Link
+                        aria-label="LinkedIn profile"
                         href="https://www.linkedin.com/in/aditya-nath-kalla/"
                         target="_blank"
+                        rel="noopener noreferrer"
                     >
                         <FontAwesomeIcon
                             className={` px-2 py-2 hover:bg-white rounded-[50%] hover:text-[#0072b1]`}
@@ -31,8 +33,10 @@ const Footer = () => {
                         />
                     </Link>
                     <Link
+                        aria-label="npm profile"
                         href="https://www.npmjs.com/~adityanath"
                         target="_blank"
+                        rel="noopener noreferrer"
                     >
                         <FontAwesomeIcon
                             className={`px-2 py-2 hover:bg-white rounded-[50%] hover:text-[#cb3837]`}

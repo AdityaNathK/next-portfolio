@@ -15,6 +15,17 @@
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
+    overflow-x: clip;
+}
+
+body {
+    min-width: 320px;
+    overflow-x: clip;
+}
+
+img,
+svg {
+    max-width: 100%;
 }
 
 #blob {
@@ -100,9 +111,15 @@ html {
 }
 
 .mainBody {
-    padding: 0 9rem;
+    padding: 0 clamp(1rem, 6.25vw, 9rem);
     position: relative;
     z-index: 10;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
 
 .contentWidth {
@@ -173,6 +190,10 @@ html {
 @media screen and (max-width: 640px) {
     .main {
         padding: 0;
+    }
+
+    html {
+        scroll-padding-top: 80px;
     }
 }
 

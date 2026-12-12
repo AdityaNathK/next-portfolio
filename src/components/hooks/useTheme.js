@@ -1,38 +1,37 @@
 "use client";
 import { useEffect, useState } from "react";
 
+/** @returns {["light" | "dark", () => void, boolean]} */
 const useTheme = () => {
-    const colorScheme = "(prefer-color-scheme: dark)";
-    const [mode, setMode] = useState("");
+    const [mode, setMode] = useState("light");
+    const [isReady, setIsReady] = useState(false);
 
     useEffect(() => {
-        const mediaQuery = window.matchMedia(colorScheme);
-        const userPreference = window.localStorage.getItem("theme");
+        const savedTheme = window.localStorage.getItem("theme");
+        const systemPrefersDark = window.matchMedia(
+            "(prefers-color-scheme: dark)"
+        ).matches;
+        const initialTheme =
+            savedTheme === "dark" || savedTheme === "light"
+                ? savedTheme
+                : systemPrefersDark
+                  ? "dark"
+                  : "light";
 
-        const handleChange = () => {
-            const newMode = userPreference === "dark" ? "dark" : "light";
-            setMode(newMode);
-            document.documentElement.classList.toggle(
-                "dark",
-                newMode === "dark"
-            );
-        };
-
-        mediaQuery.addEventListener("change", handleChange);
-
-        return () => mediaQuery.removeEventListener("change", handleChange);
+        setMode(initialTheme);
+        document.documentElement.classList.toggle("dark", initialTheme === "dark");
+        setIsReady(true);
     }, []);
 
     useEffect(() => {
+        if (!isReady) return;
         window.localStorage.setItem("theme", mode);
         document.documentElement.classList.toggle("dark", mode === "dark");
-    }, [mode]);
+    }, [isReady, mode]);
 
-    const toggleMode = () => {
-        setMode((prevMode) => (prevMode === "light" ? "dark" : "light"));
-    };
+    const toggleMode = () => setMode((prevMode) => prevMode === "light" ? "dark" : "light");
 
-    return [mode, toggleMode];
+    return [mode, toggleMode, isReady];
 };
 
 export default useTheme;

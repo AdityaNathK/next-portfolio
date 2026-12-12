@@ -40,6 +40,18 @@
     text-align: center;
 }
 
+@media (max-width: 640px) {
+    .title {
+        font-size: clamp(2rem, 9vw, 3rem);
+        line-height: 1.15;
+        text-align: center;
+    }
+
+    .subTitle {
+        padding: 1rem;
+    }
+}
+
 /* CSS hack using multiple box-shadows to get them **Stars** */
 
 .stars {

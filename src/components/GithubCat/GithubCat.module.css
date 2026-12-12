@@ -53,3 +53,9 @@
         animation: octocat-wave 560ms ease-in-out;
     }
 }
+
+@media (max-width: 640px) {
+    .githubCorner {
+        display: none;
+    }
+}
