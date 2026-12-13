@@ -41,7 +41,7 @@ const Portfolio = () => {
     }, [activeProject]);
 
     return (
-        <section id="portfolio" className="h-full mb-14 sm:mb-20 contentWidth mainBody">
+        <section id="portfolio" className="h-full mb-12 sm:mb-20 contentWidth mainBody">
             <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass dark:text-sky-400">
                 {siteData.content.portfolioHeading}
             </h1>
