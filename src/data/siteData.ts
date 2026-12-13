@@ -20,6 +20,21 @@ export type Skill =
     | { name: string; type: "fontawesome"; icon: IconProp; styleClass: string }
     | { name: string; type: "image"; styleClass: string };
 
+export type Project = {
+    title: string;
+    description: string;
+    image: string;
+    imageAlt: string;
+    technologies: { name: string; image: string }[];
+    previewClassName: string;
+    links: {
+        github?: string;
+        appStore?: string;
+        playStore?: string;
+        website?: string;
+    };
+};
+
 export const siteData = {
     brand: {
         logoMark: "[AN]",
@@ -113,22 +128,43 @@ export const siteData = {
         {
             title: "Portfolio Website",
             description: "A responsive personal site presenting projects, skills, and contact details.",
-            technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
+            image: "/assets/images/anime.jpg",
+            imageAlt: "Illustrated web developer working at a laptop",
+            technologies: [
+                { name: "Next.js", image: "/assets/images/fa-next.svg" },
+                { name: "TypeScript", image: "/assets/images/fa-typescript.svg" },
+                { name: "Tailwind CSS", image: "/assets/images/fa-tailwind.svg" },
+            ],
             previewClassName: "from-sky-400 to-indigo-700",
+            links: {},
         },
         {
             title: "Mobile App Concept",
             description: "A sample mobile interface focused on clear navigation and accessible controls.",
-            technologies: ["Flutter", "Dart", "Figma"],
+            image: "/assets/images/anime.jpg",
+            imageAlt: "Illustrated mobile app design project preview",
+            technologies: [
+                { name: "Flutter", image: "/assets/images/fa-flutter.svg" },
+                { name: "Dart", image: "/assets/images/fa-flutter.svg" },
+                { name: "Figma", image: "/assets/images/fa-css.svg" },
+            ],
             previewClassName: "from-rose-300 to-orange-500",
+            links: {},
         },
         {
             title: "Analytics Dashboard",
             description: "A sample dashboard layout for reviewing useful metrics and activity at a glance.",
-            technologies: ["React", "CSS", "JavaScript"],
+            image: "/assets/images/anime.jpg",
+            imageAlt: "Illustrated analytics and web development project preview",
+            technologies: [
+                { name: "React", image: "/assets/images/fa-react.svg" },
+                { name: "CSS", image: "/assets/images/fa-css.svg" },
+                { name: "JavaScript", image: "/assets/images/fa-js.svg" },
+            ],
             previewClassName: "from-emerald-300 to-teal-700",
+            links: {},
         },
-    ],
+    ] as Project[],
     skills: [
         { name: "HTML", type: "fontawesome", icon: faHtml5, styleClass: "htmlBrand" },
         { name: "CSS", type: "fontawesome", icon: faCss3Alt, styleClass: "cssBrand" },
