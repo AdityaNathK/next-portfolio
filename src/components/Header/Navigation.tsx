@@ -18,7 +18,7 @@ type NavProps = {
     isButton: boolean;
 };
 
-export const CustomLink = (props: NavProps) => {
+const CustomLink = (props: NavProps) => {
     const { href, title, className, isButton } = props;
     const handleScroll = (
         e: React.MouseEvent<HTMLAnchorElement, MouseEvent>

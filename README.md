@@ -17,6 +17,10 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
+## Installable app
+
+The site includes a web app manifest, install icons, and a production service worker. After deployment over HTTPS, supported browsers can install it from their browser menu or install prompt. On iPhone and iPad, use Share → Add to Home Screen. The service worker caches the app shell and static assets for repeat visits and provides an offline page; contact form submissions still require a network connection.
+
 ## Contact form configuration
 
 The contact form uses EmailJS. Add these values to a `.env.local` file in the project root:

@@ -11,7 +11,7 @@ const Home: NextPage = () => {
     return (
         <main>
             <div className="dark:bg-[#332a43] main"></div>
-            <div className="dark:bg-[#5c4d76]  gradient"></div>
+            <div className="gradient-background"></div>
             <Navigation />
             <Landing />
             <About />
