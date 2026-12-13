@@ -23,6 +23,7 @@ export type Skill =
 export type Project = {
     title: string;
     description: string;
+    shortDescription?: string;
     image: string;
     imageAlt: string;
     technologies: { name: string; image: string; lightImage?: string }[];
@@ -128,6 +129,7 @@ export const siteData = {
         {
             title: "Portfolio Website",
             description: "A responsive personal site presenting projects, skills, and contact details.",
+            shortDescription: "Responsive portfolio for projects, skills, and contact details.",
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated web developer working at a laptop",
             technologies: [
@@ -145,6 +147,7 @@ export const siteData = {
         {
             title: "Mobile App Concept",
             description: "A sample mobile interface focused on clear navigation and accessible controls.",
+            shortDescription: "Mobile UI concept with simple, accessible navigation.",
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated mobile app design project preview",
             technologies: [
@@ -162,6 +165,7 @@ export const siteData = {
         {
             title: "Analytics Dashboard",
             description: "A sample dashboard layout for reviewing useful metrics and activity at a glance.",
+            shortDescription: "Dashboard concept for key metrics and recent activity.",
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated analytics and web development project preview",
             technologies: [
@@ -178,6 +182,7 @@ export const siteData = {
         {
             title: "Mobile App Concept",
             description: "A sample mobile interface focused on clear navigation and accessible controls.",
+            shortDescription: "Mobile UI concept with simple, accessible navigation.",
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated mobile app design project preview",
             technologies: [
@@ -191,6 +196,7 @@ export const siteData = {
         {
             title: "Mobile App Concept",
             description: "A sample mobile interface focused on clear navigation and accessible controls.",
+            shortDescription: "Mobile UI concept with simple, accessible navigation.",
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated mobile app design project preview",
             technologies: [
@@ -204,6 +210,7 @@ export const siteData = {
         {
             title: "Mobile App Concept",
             description: "A sample mobile interface focused on clear navigation and accessible controls.",
+            shortDescription: "Mobile UI concept with simple, accessible navigation.",
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated mobile app design project preview",
             technologies: [

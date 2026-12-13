@@ -127,15 +127,27 @@ const Navigation = () => {
                             )}
                         </button>
                     </nav>
-                    <Link
-                        aria-label={siteData.socialProfiles.github.label}
-                        href={siteData.socialProfiles.github.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="hidden max-[640px]:inline-flex items-center justify-center rounded-full p-2 text-[#332a43] hover:bg-slate-100 dark:text-slate-100 dark:hover:bg-white/10"
-                    >
-                        <FontAwesomeIcon icon={faGithub} className="h-5 w-5" />
-                    </Link>
+                    <div className="ml-auto flex items-center gap-1 md:hidden">
+                        <button
+                            type="button"
+                            aria-label={mode === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+                            title={mode === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+                            disabled={!themeReady}
+                            onClick={toggleMode}
+                            className="inline-flex h-10 w-10 items-center justify-center rounded-full text-[#332a43] transition-colors hover:bg-red-400/10 hover:text-red-500 disabled:opacity-50 dark:text-slate-100 dark:hover:bg-sky-400/10 dark:hover:text-sky-400"
+                        >
+                            <FontAwesomeIcon icon={mode === "dark" ? faSun : faMoon} className="h-5 w-5" />
+                        </button>
+                        <Link
+                            aria-label={siteData.socialProfiles.github.label}
+                            href={siteData.socialProfiles.github.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex h-10 w-10 items-center justify-center rounded-full text-[#332a43] transition-colors hover:bg-slate-100 dark:text-slate-100 dark:hover:bg-white/10"
+                        >
+                            <FontAwesomeIcon icon={faGithub} className="h-5 w-5" />
+                        </Link>
+                    </div>
                 </div>
             </header>
         </>

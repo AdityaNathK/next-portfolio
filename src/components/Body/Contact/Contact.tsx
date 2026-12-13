@@ -39,7 +39,7 @@ const Contact = () => {
     const submitBtnStyles = "w-full sm:w-auto px-12 sm:px-20 py-3 bg-red-400 text-lg sm:text-xl hover:bg-sky-600 dark:hover:bg-red-400 font-semibold text-slate-200 dark:bg-sky-500 dark:hover:text-white border-none cursor-pointer rounded";
 
     return (
-        <div className="grid grid-cols-1 md:grid-cols-2 max-w-[1440px] mainBody mx-auto mb-12 sm:mb-20 gap-8 lg:gap-12 items-center dark:bg-transparent">
+        <div className="grid grid-cols-1 md:grid-cols-2 max-w-[1440px] mainBody mx-auto mb-12 sm:mb-20 gap-8 lg:gap-12 items-center dark:bg-transparent sectionDivider">
             <section id="contact" className="h-full w-full min-w-0 relative py-0 backdrop-blur contentWidth order-1">
                 <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass dark:text-sky-400">
                     {siteData.content.contactHeading}

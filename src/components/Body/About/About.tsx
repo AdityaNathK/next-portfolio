@@ -4,7 +4,7 @@ import { siteData } from "@/data/siteData";
 
 const About = () => {
     return (
-        <section id="about" className="mainBody mb-12 sm:mb-20 contentWidth">
+        <section id="about" className="mainBody mb-12 sm:mb-20 contentWidth sectionDivider">
             <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(220px,320px)] gap-8 lg:gap-12 items-center">
                 <div className="min-w-0">
                     <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-8 font-semibold headingClass dark:text-sky-400">

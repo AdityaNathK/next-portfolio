@@ -198,6 +198,39 @@ svg {
     margin-right: auto;
 }
 
+.projectCardDescription {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+@media (min-width: 640px) {
+    .projectCardDescription {
+        display: block;
+        overflow: visible;
+        -webkit-line-clamp: unset;
+    }
+}
+
+.sectionDivider::after {
+    content: "";
+    position: absolute;
+    right: clamp(1rem, 6.25vw, 9rem);
+    bottom: -24px;
+    left: clamp(1rem, 6.25vw, 9rem);
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        rgba(248, 113, 113, 0),
+        rgba(248, 113, 113, 0.32) 30%,
+        rgba(56, 189, 248, 0.32) 70%,
+        rgba(56, 189, 248, 0)
+    );
+    opacity: 0.65;
+    pointer-events: none;
+}
+
 /* 
   Note: The styles for this gradient grid background is heavily inspired by the 
   creator of this amazing site (https://dub.sh) – all credits go to them! 

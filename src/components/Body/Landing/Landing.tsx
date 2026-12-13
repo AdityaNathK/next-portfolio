@@ -21,7 +21,7 @@ const Landing = () => {
     return (
         <div
             id="home"
-            className="flex flex-col justify-center relative min-h-[calc(100svh-5rem)] py-16 items-center mainBody contentWidth"
+            className="flex flex-col justify-center relative min-h-[calc(100svh-5rem)] py-16 items-center mainBody contentWidth mb-12 sm:mb-20 sectionDivider"
         >
             <section className="flex w-full max-w-5xl flex-col justify-between self-center relative md:-top-12 text-[#332a43] dark:text-slate-200">
                 <div className="mx-auto mb-4 flex h-44 w-44 items-center justify-center md:hidden">

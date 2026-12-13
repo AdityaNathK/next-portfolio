@@ -34,21 +34,21 @@ const ProjectGrid = ({ projects, onSelectProject }: ProjectGridProps) => (
                         <h2 className="text-base font-semibold leading-tight text-[#332a43] transition-colors group-hover:text-red-500 sm:mb-2 sm:text-xl lg:text-2xl dark:text-slate-100 dark:group-hover:text-sky-400">
                         {project.title}
                     </h2>
-                    <p className="mb-5 hidden flex-1 text-base leading-relaxed text-[#332a43] sm:block dark:text-slate-300">
-                        {project.description}
+                    <p className="projectCardDescription mt-1 text-xs leading-snug text-[#332a43] sm:mb-5 sm:mt-0 sm:flex-1 sm:text-base sm:leading-relaxed dark:text-slate-300">
+                        {project.shortDescription ?? project.description}
                     </p>
                     <ul aria-label="Technologies" className="mt-3 flex flex-wrap items-center gap-2 sm:mt-0 sm:gap-3">
                         {project.technologies.map((technology) => (
                             <li key={technology.name} className="group/tech relative">
                                 <span className="sr-only">{technology.name}</span>
-                                <span className="flex h-5 w-5 items-center justify-center rounded-md border border-slate-300 bg-white shadow-sm transition-all group-hover/tech:scale-105 group-hover/tech:border-red-400 sm:h-11 sm:w-11 sm:rounded-lg dark:border-slate-500 dark:bg-white dark:group-hover/tech:border-sky-400">
+                                <span className="flex h-7 w-7 items-center justify-center rounded-md border border-slate-300 bg-white shadow-sm transition-all group-hover/tech:scale-105 group-hover/tech:border-red-400 sm:h-11 sm:w-11 sm:rounded-lg dark:border-slate-500 dark:bg-white dark:group-hover/tech:border-sky-400">
                                     <Image
                                         src={technology.lightImage ?? technology.image}
                                         alt=""
-                                        width={10}
-                                        height={10}
+                                        width={28}
+                                        height={28}
                                         title={technology.name}
-                                        className="h-5 w-5 object-contain sm:h-3 sm:w-3"
+                                        className="h-[18px] w-[18px] object-contain sm:h-7 sm:w-7"
                                     />
                                 </span>
                                 <span className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 whitespace-nowrap rounded bg-slate-900 px-2 py-1 text-xs font-medium text-white opacity-0 shadow transition-opacity group-hover/tech:opacity-100">
