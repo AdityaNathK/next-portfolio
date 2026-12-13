@@ -10,14 +10,17 @@ const Contact = () => {
     const [status, setStatus] = useState("");
     const [isSending, setIsSending] = useState(false);
 
-    const serverID = process.env.NEXT_PUBLIC_EMAILJS_SERVER_ID ?? "";
+    const serviceID =
+        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ??
+        process.env.NEXT_PUBLIC_EMAILJS_SERVER_ID ??
+        "";
     const templateID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ?? "";
     const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "";
 
     const sendEmail = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        if (!serverID || !templateID || !publicKey) {
-            setStatus("The contact form is not configured yet. Please email me directly.");
+        if (!serviceID || !templateID || !publicKey) {
+            setStatus("EmailJS is not configured. Add the service ID, template ID, and public key to .env.local, then restart the dev server.");
             return;
         }
         if (!form.current) return;
@@ -25,11 +28,11 @@ const Contact = () => {
         setIsSending(true);
         setStatus("");
         try {
-            await emailjs.sendForm(serverID, templateID, form.current, publicKey);
-            setStatus("Thanks! Your message has been sent.");
+            await emailjs.sendForm(serviceID, templateID, form.current, publicKey);
+            setStatus(siteData.content.contactSuccessMessage);
             form.current.reset();
         } catch {
-            setStatus("Your message could not be sent. Please try again later.");
+            setStatus(siteData.content.contactErrorMessage);
         } finally {
             setIsSending(false);
         }

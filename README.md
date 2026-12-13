@@ -22,7 +22,7 @@ Open [http://localhost:3000](http://localhost:3000).
 The contact form uses EmailJS. Add these values to a `.env.local` file in the project root:
 
 ```dotenv
-NEXT_PUBLIC_EMAILJS_SERVER_ID=your_service_id
+NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
 NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
 NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
 ```

@@ -51,6 +51,8 @@ export const siteData = {
             "In this portfolio, you'll find a collection of work that highlights my dedication to creating clean and intuitive user interfaces. These sample cards are placeholders for project details.",
         contactHeading: "Contact Me",
         contactIntro: "Don't be shy! Send me a message.",
+        contactSuccessMessage: "Thanks! Your message has been sent. I'll get back to you soon.",
+        contactErrorMessage: "Your message could not be sent. Please try again later. You can also reach me directly from LinkedIn or GitHub.",
         copyrightNotice: "All rights are reserved to",
     },
     person: {
