@@ -2,6 +2,10 @@
 
 A single-page portfolio built with Next.js 13 App Router, React, TypeScript, and Tailwind CSS.
 
+## Personalizing the portfolio
+
+Edit [`src/data/siteData.ts`](src/data/siteData.ts) to update the site identity, metadata, logo text, profile copy and images, social profiles, project cards, and skill stack. Keep image files in `public/assets` and update their paths in the data file. The page components read from this data so a new portfolio can reuse the same layout.
+
 ## Getting started
 
 Install dependencies and start the development server:

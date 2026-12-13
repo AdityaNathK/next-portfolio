@@ -148,7 +148,7 @@ svg {
 
 .main:after {
     content: "";
-    background-image: url("/assets/images/grid.svg");
+    background-image: var(--site-grid-image);
     z-index: 1;
     position: absolute;
     width: 100%;
@@ -170,7 +170,7 @@ svg {
 
 .dark .main:after {
     content: "";
-    background-image: url("/assets/images/grid.svg");
+    background-image: var(--site-grid-image);
     z-index: 1;
     position: absolute;
     width: 100%;

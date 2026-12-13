@@ -1,8 +1,9 @@
 import "@/styles/globals.css";
+import { siteData } from "@/data/siteData";
 
 export const metadata = {
-    title: "Aditya Nath | Portfolio",
-    description: "Welcome to Aditya Nath's Portfolio",
+    title: siteData.brand.pageTitle,
+    description: siteData.brand.pageDescription,
 };
 
 export default function RootLayout({
@@ -12,9 +13,13 @@ export default function RootLayout({
 }: {
     children: React.ReactNode;
 }) {
+    const siteStyles = {
+        "--site-grid-image": `url("${siteData.images.grid}")`,
+    } as React.CSSProperties;
+
     return (
         <html lang="en">
-            <body className="rajdhani-regular">{children}</body>
+            <body className="rajdhani-regular" style={siteStyles}>{children}</body>
         </html>
     );
 }

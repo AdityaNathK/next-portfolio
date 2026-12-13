@@ -1,14 +1,15 @@
 import React from "react";
 import styles from "./GithubCat.module.css";
+import { siteData } from "@/data/siteData";
 
 const GithubCat = () => {
     return (
         <a
             target="_blank"
-            href="https://github.com/AdityaNathK"
+            href={siteData.socialProfiles.github.href}
             className={styles.githubCorner}
-            aria-label="Follow me on GitHub"
-            title="Follow me on GitHub"
+            aria-label={siteData.socialProfiles.github.label}
+            title={siteData.socialProfiles.github.label}
         >
             <svg
                 width="80"

@@ -8,6 +8,7 @@ import { faSun, faMoon } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import GithubCat from "@components/GithubCat/GithubCat";
 import GithubCatDark from "@components/GithubCat/GithubCatDark";
+import { siteData } from "@/data/siteData";
 
 type NavProps = {
     href: string;
@@ -127,8 +128,8 @@ const Navigation = () => {
                         </button>
                     </nav>
                     <Link
-                        aria-label="GitHub profile"
-                        href="https://github.com/AdityaNathK"
+                        aria-label={siteData.socialProfiles.github.label}
+                        href={siteData.socialProfiles.github.href}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hidden max-[640px]:inline-flex items-center justify-center rounded-full p-2 text-[#332a43] hover:bg-slate-100 dark:text-slate-100 dark:hover:bg-white/10"

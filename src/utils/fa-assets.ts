@@ -1,6 +1,8 @@
-export const htmlLogo = '/assets/images/fa-html.svg';
-export const tsLogo = '/assets/images/fa-ts.svg';
-export const nextLogo = '/assets/images/fa-next.svg';
-export const ausFlag = '/assets/images/aus.svg';
-export const githubLogo = '/assets/images/fa-github.svg';
-export const linkedinLogo = '/assets/images/fa-linkedin.svg';
+import { siteData } from "@/data/siteData";
+
+export const htmlLogo = siteData.images.techLogos.html;
+export const tsLogo = siteData.images.techLogos.typescript;
+export const nextLogo = siteData.images.techLogos.next;
+export const ausFlag = siteData.images.techLogos.australiaFlag;
+export const githubLogo = siteData.images.techLogos.github;
+export const linkedinLogo = siteData.images.techLogos.linkedin;

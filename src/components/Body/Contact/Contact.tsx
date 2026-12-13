@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 import Image from "next/image";
+import { siteData } from "@/data/siteData";
 
 const Contact = () => {
     const form = useRef<HTMLFormElement>(null);
@@ -41,10 +42,10 @@ const Contact = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 max-w-[1440px] mainBody mx-auto mb-14 sm:mb-20 gap-8 lg:gap-12 items-center dark:bg-transparent">
             <section id="contact" className="h-full w-full min-w-0 relative py-0 backdrop-blur contentWidth order-1">
                 <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass dark:text-sky-400">
-                    Contact Me
+                    {siteData.content.contactHeading}
                 </h1>
                 <p className="text-left text-base sm:text-lg leading-relaxed mb-6 sm:mb-8 font-medium text-[#332a43] dark:text-slate-200">
-                    Don&apos;t be shy! Send me a message.
+                    {siteData.content.contactIntro}
                 </p>
                 <form ref={form} onSubmit={sendEmail} className="flex flex-col gap-5 max-w-[600px] dark:text-slate-200 text-[#332a43]">
                     <div className="flex flex-col gap-2">
@@ -68,7 +69,7 @@ const Contact = () => {
             <section aria-hidden="true" className="hidden md:flex w-full items-center justify-end order-2">
                 <Image
                     className="relative w-full max-w-xl rounded-xl"
-                    src="/assets/images/mail.webp"
+                    src={siteData.images.contact}
                     alt=""
                     width={600}
                     height={600}

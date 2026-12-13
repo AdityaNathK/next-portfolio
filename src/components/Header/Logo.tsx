@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteData } from "@/data/siteData";
 
 const Logo = () => {
     const handleScroll = (
@@ -18,7 +19,7 @@ const Logo = () => {
     return (
         <div className="flex items-center justify-center text-4xl  text-black rounded dark:text-slate-200">
             <Link href="#home" className="logo" onClick={handleScroll}>
-                [AN]
+                {siteData.brand.logoMark}
             </Link>
         </div>
     );
