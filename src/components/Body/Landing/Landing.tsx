@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Image from "next/image";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import ScrollIndicator from "@components/ScrollIndicator/ScrollIndicator";
 import { useEffect, useState } from "react";
@@ -23,6 +24,17 @@ const Landing = () => {
             className="flex flex-col justify-center relative min-h-[calc(100svh-5rem)] py-16 items-center mainBody contentWidth"
         >
             <section className="flex w-full max-w-5xl flex-col justify-between self-center relative md:-top-12 text-[#332a43] dark:text-slate-200">
+                <div className="mx-auto mb-4 flex h-44 w-44 items-center justify-center md:hidden">
+                    <Image
+                        src={siteData.images.portrait.src}
+                        alt={siteData.images.portrait.alt}
+                        width={240}
+                        height={240}
+                        priority
+                        sizes="176px"
+                        className="h-full w-full object-contain"
+                    />
+                </div>
                 <div className="text-2xl my-2">
                     <h1 className="text-3xl sm:text-4xl md:text-5xl text-center leading-tight">
                         {siteData.content.heroGreeting}&nbsp;
