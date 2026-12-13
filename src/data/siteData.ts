@@ -25,7 +25,7 @@ export type Project = {
     description: string;
     image: string;
     imageAlt: string;
-    technologies: { name: string; image: string }[];
+    technologies: { name: string; image: string; lightImage?: string }[];
     previewClassName: string;
     links: {
         github?: string;
@@ -131,11 +131,61 @@ export const siteData = {
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated web developer working at a laptop",
             technologies: [
-                { name: "Next.js", image: "/assets/images/fa-next.svg" },
-                { name: "TypeScript", image: "/assets/images/fa-typescript.svg" },
-                { name: "Tailwind CSS", image: "/assets/images/fa-tailwind.svg" },
+                { name: "Next.js", image: "/assets/images/fa-next.svg", lightImage: "/assets/images/fa-next-dark.svg" },
+                { name: "TypeScript", image: "/assets/images/fa-typescript.svg", lightImage: "/assets/images/fa-typescript-dark.svg" },
+                { name: "Tailwind CSS", image: "/assets/images/fa-tailwind.svg", lightImage: "/assets/images/fa-tailwind-dark.svg" },
             ],
             previewClassName: "from-sky-400 to-indigo-700",
+            // Replace these example.com URLs with the real project links.
+            links: {
+                github: "https://example.com/github/portfolio-website",
+                website: "https://example.com/portfolio-website",
+            },
+        },
+        {
+            title: "Mobile App Concept",
+            description: "A sample mobile interface focused on clear navigation and accessible controls.",
+            image: "/assets/images/anime.jpg",
+            imageAlt: "Illustrated mobile app design project preview",
+            technologies: [
+                { name: "Flutter", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Dart", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Figma", image: "/assets/images/fa-css.svg", lightImage: "/assets/images/fa-css-dark.svg" },
+            ],
+            previewClassName: "from-rose-300 to-orange-500",
+            links: {
+                github: "https://example.com/github/mobile-app-concept",
+                appStore: "https://example.com/app-store/mobile-app-concept",
+                playStore: "https://example.com/play-store/mobile-app-concept",
+            },
+        },
+        {
+            title: "Analytics Dashboard",
+            description: "A sample dashboard layout for reviewing useful metrics and activity at a glance.",
+            image: "/assets/images/anime.jpg",
+            imageAlt: "Illustrated analytics and web development project preview",
+            technologies: [
+                { name: "React", image: "/assets/images/fa-react.svg", lightImage: "/assets/images/fa-react-dark.svg" },
+                { name: "CSS", image: "/assets/images/fa-css.svg", lightImage: "/assets/images/fa-css-dark.svg" },
+                { name: "JavaScript", image: "/assets/images/fa-js-dark.svg", lightImage: "/assets/images/fa-js-dark.svg" },
+            ],
+            previewClassName: "from-emerald-300 to-teal-700",
+            links: {
+                github: "https://example.com/github/analytics-dashboard",
+                website: "https://example.com/analytics-dashboard",
+            },
+        },
+        {
+            title: "Mobile App Concept",
+            description: "A sample mobile interface focused on clear navigation and accessible controls.",
+            image: "/assets/images/anime.jpg",
+            imageAlt: "Illustrated mobile app design project preview",
+            technologies: [
+                { name: "Flutter", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Dart", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Figma", image: "/assets/images/fa-css.svg", lightImage: "/assets/images/fa-css-dark.svg" },
+            ],
+            previewClassName: "from-rose-300 to-orange-500",
             links: {},
         },
         {
@@ -144,24 +194,24 @@ export const siteData = {
             image: "/assets/images/anime.jpg",
             imageAlt: "Illustrated mobile app design project preview",
             technologies: [
-                { name: "Flutter", image: "/assets/images/fa-flutter.svg" },
-                { name: "Dart", image: "/assets/images/fa-flutter.svg" },
-                { name: "Figma", image: "/assets/images/fa-css.svg" },
+                { name: "Flutter", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Dart", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Figma", image: "/assets/images/fa-css.svg", lightImage: "/assets/images/fa-css-dark.svg" },
             ],
             previewClassName: "from-rose-300 to-orange-500",
             links: {},
         },
         {
-            title: "Analytics Dashboard",
-            description: "A sample dashboard layout for reviewing useful metrics and activity at a glance.",
+            title: "Mobile App Concept",
+            description: "A sample mobile interface focused on clear navigation and accessible controls.",
             image: "/assets/images/anime.jpg",
-            imageAlt: "Illustrated analytics and web development project preview",
+            imageAlt: "Illustrated mobile app design project preview",
             technologies: [
-                { name: "React", image: "/assets/images/fa-react.svg" },
-                { name: "CSS", image: "/assets/images/fa-css.svg" },
-                { name: "JavaScript", image: "/assets/images/fa-js.svg" },
+                { name: "Flutter", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Dart", image: "/assets/images/fa-flutter.svg", lightImage: "/assets/images/fa-flutter-dark.svg" },
+                { name: "Figma", image: "/assets/images/fa-css.svg", lightImage: "/assets/images/fa-css-dark.svg" },
             ],
-            previewClassName: "from-emerald-300 to-teal-700",
+            previewClassName: "from-rose-300 to-orange-500",
             links: {},
         },
     ] as Project[],
