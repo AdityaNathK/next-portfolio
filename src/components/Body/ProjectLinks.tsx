@@ -3,7 +3,7 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faApple, faGithub, faGooglePlay } from "@fortawesome/free-brands-svg-icons";
 import { faGlobe } from "@fortawesome/free-solid-svg-icons";
-import type { Project } from "@/data/siteData";
+import type { Project } from "@/data/portfolioData";
 
 const ProjectLinks = ({ project }: { project: Project }) => (
     <div className="flex flex-wrap gap-2">

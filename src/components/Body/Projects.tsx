@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { siteData, type Project } from "@/data/siteData";
+import { portfolioData, type Project } from "@/data/portfolioData";
 import ProjectDetails from "@/components/Body/ProjectDetails";
 import ProjectGrid from "@/components/Body/ProjectGrid";
 import Construction from "@components/UnderConstruction/UnderConstruction";
@@ -43,12 +43,12 @@ const Portfolio = () => {
     return (
         <section id="portfolio" className="h-full mb-12 sm:mb-20 contentWidth mainBody sectionDivider">
             <h1 className="text-left text-3xl sm:text-4xl leading-tight mb-6 sm:mb-10 font-semibold headingClass dark:text-sky-400">
-                {siteData.content.portfolioHeading}
+                {portfolioData.heading}
             </h1>
             <p className="text-base sm:text-lg md:text-xl leading-relaxed font-medium mb-6 sm:mb-10 text-[#332a43] dark:text-slate-200">
-                {siteData.content.portfolioIntro}
+                {portfolioData.intro}
             </p>
-            <ProjectGrid projects={siteData.projects} onSelectProject={setActiveProject} />
+            <ProjectGrid projects={portfolioData.projects} onSelectProject={setActiveProject} />
             {activeProject && <ProjectDetails project={activeProject} onClose={() => setActiveProject(null)} />}
             {/* <div className="h-[400px]"><Construction /></div> */}
         </section>

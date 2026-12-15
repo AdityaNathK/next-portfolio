@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import type { Project } from "@/data/siteData";
+import type { Project } from "@/data/portfolioData";
 import ProjectLinks from "@/components/Body/ProjectLinks";
 
 type ProjectGridProps = {

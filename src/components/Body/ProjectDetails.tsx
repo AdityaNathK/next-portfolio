@@ -4,7 +4,7 @@ import Image from "next/image";
 import { createPortal } from "react-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faXmark } from "@fortawesome/free-solid-svg-icons";
-import type { Project } from "@/data/siteData";
+import type { Project } from "@/data/portfolioData";
 import ProjectLinks from "@/components/Body/ProjectLinks";
 
 type ProjectDetailsProps = {
